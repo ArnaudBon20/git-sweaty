@@ -20188,5 +20188,15 @@
     "start_date_local": "2026-12-08T11:58:07Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 26113.1,
+    "elevation_gain": 18.0,
+    "id": 21276898671,
+    "moving_time": 3133.0,
+    "start_date_local": "2026-12-08T19:00:38Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

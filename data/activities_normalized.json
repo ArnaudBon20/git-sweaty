@@ -20288,5 +20288,15 @@
     "start_date_local": "2026-12-31T11:57:09Z",
     "type": "OtherSports",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 10858.0,
+    "elevation_gain": 261.0,
+    "id": 21544807251,
+    "moving_time": 3875.0,
+    "start_date_local": "2027-01-01T13:07:11Z",
+    "type": "Run",
+    "year": 2027
   }
 ]
